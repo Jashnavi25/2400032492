@@ -1,0 +1,70 @@
+/* Reset basic browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Make the app take full viewport */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #007bff;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+/* Navigation links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  transform: scale(1.05);
+}
+
+/* Active link */
+.active {
+  font-weight: 700;
+  border-bottom: 2px solid white;
+}
+
+/* Page container */
+.page {
+  min-height: calc(100vh - 60px); /* full height minus navbar */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Headings */
+.page h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+/* Paragraphs */
+.page p {
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 800px;
+}
